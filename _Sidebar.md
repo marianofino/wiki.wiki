@@ -6,5 +6,5 @@
 
 ---
 
-**Other links**
+**External links**
 * [Blog](https://marianofino.wordpress.com/)
